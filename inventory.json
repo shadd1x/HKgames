@@ -153,16 +153,22 @@
       "precio_total": 106.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "CYBERPUNK 2077",
-      "precio_unitario": 62.0,
-      "precio_total": 0.0
+      "precio_unitario": 56.0,
+      "precio_total": 56.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
+      "nombre": "CREW MOTORFEST",
+      "precio_unitario": 45.0,
+      "precio_total": 45.0
+    },
+    {
+      "cantidad": 3,
       "nombre": "DONKEY KONG BANANZA",
       "precio_unitario": 69.0,
-      "precio_total": 0.0
+      "precio_total": 207.0
     },
     {
       "cantidad": 1,
@@ -201,10 +207,10 @@
       "precio_total": 441.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "FINAL FANTASY VII INTEGRADE",
-      "precio_unitario": 39.0,
-      "precio_total": 0.0
+      "precio_unitario": 41.0,
+      "precio_total": 41.0
     },
     {
       "cantidad": 1,
@@ -285,16 +291,16 @@
       "precio_total": 44.0
     },
     {
-      "cantidad": 1,
+      "cantidad": 4,
       "nombre": "MARIO JAMBOREE + TV",
       "precio_unitario": 66.0,
-      "precio_total": 66.0
+      "precio_total": 264.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 3,
       "nombre": "MARIO KART WORLD",
-      "precio_unitario": 72.0,
-      "precio_total": 0.0
+      "precio_unitario": 71.0,
+      "precio_total": 213.0
     },
     {
       "cantidad": 2,
@@ -305,14 +311,20 @@
     {
       "cantidad": 1,
       "nombre": "MARIO WONDER + MEETUP",
-      "precio_unitario": 70.0,
-      "precio_total": 70.0
+      "precio_unitario": 68.0,
+      "precio_total": 68.0
     },
     {
       "cantidad": 5,
       "nombre": "METAL GEAR SOLID MASTER COLLECTION VOL. 2",
       "precio_unitario": 42.0,
       "precio_total": 210.0
+    },
+    {
+      "cantidad": 1,
+      "nombre": "METAPHOR REFANTAZIO",
+      "precio_unitario": 39.0,
+      "precio_total": 39.0
     },
     {
       "cantidad": 1,
@@ -327,28 +339,28 @@
       "precio_total": 49.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "MOUSE PI FOR HIRE",
       "precio_unitario": 39.0,
-      "precio_total": 0.0
+      "precio_total": 39.0
     },
     {
-      "cantidad": 0,
-      "nombre": "OCTOPATH TRAVELER",
-      "precio_unitario": 46.0,
-      "precio_total": 0.0
+      "cantidad": 1,
+      "nombre": "OCTOPATH TRAVELLER 1+2",
+      "precio_unitario": 59.0,
+      "precio_total": 59.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "PAC-MAN 2",
       "precio_unitario": 26.0,
-      "precio_total": 0.0
+      "precio_total": 26.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "PERSONA 3 RELOAD",
-      "precio_unitario": 58.0,
-      "precio_total": 0.0
+      "precio_unitario": 49.0,
+      "precio_total": 49.0
     },
     {
       "cantidad": 12,
@@ -375,10 +387,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "RAYMAN LEGENDS RETOLD",
       "precio_unitario": 42.0,
-      "precio_total": 0.0
+      "precio_total": 42.0
     },
     {
       "cantidad": 2,
@@ -417,6 +429,12 @@
       "precio_total": 60.0
     },
     {
+      "cantidad": 1,
+      "nombre": "SONIC RACING CROSSWORLD YEAR EDICION",
+      "precio_unitario": 54.0,
+      "precio_total": 54.0
+    },
+    {
       "cantidad": 4,
       "nombre": "SONIC SHADOW GENERATION",
       "precio_unitario": 46.0,
@@ -429,10 +447,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "SPONGEBOB SQUAREPANT TITAN OF THE TIDE",
       "precio_unitario": 38.0,
-      "precio_total": 0.0
+      "precio_total": 38.0
     },
     {
       "cantidad": 2,
@@ -489,22 +507,22 @@
       "precio_total": 36.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 1,
       "nombre": "ZELDA BREATH OF THE WILD",
       "precio_unitario": 64.0,
-      "precio_total": 128.0
+      "precio_total": 64.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "ZELDA TEARS OF THE KINGDOM",
-      "precio_unitario": 67.0,
-      "precio_total": 0.0
+      "precio_unitario": 64.0,
+      "precio_total": 64.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 5,
       "nombre": "ZELDA OCARINA OF TIME NORMAL",
-      "precio_unitario": 72.0,
-      "precio_total": 144.0
+      "precio_unitario": 71.0,
+      "precio_total": 355.0
     },
     {
       "cantidad": 3,
@@ -750,7 +768,7 @@
     },
     {
       "cantidad": 9,
-      "nombre": "FIRE EMBLEM WARRIORS: THREE HOPES",
+      "nombre": "FIRE EMBLEM WARRIORS : THREE HOPES",
       "precio_unitario": 36.0,
       "precio_total": 324.0
     },
@@ -857,6 +875,12 @@
       "precio_total": 0.0
     },
     {
+      "cantidad": 1,
+      "nombre": "JUST DANCE DECADES OF HITS",
+      "precio_unitario": 38.0,
+      "precio_total": 38.0
+    },
+    {
       "cantidad": 3,
       "nombre": "KIRBI LA TIERA OLVIDADA",
       "precio_unitario": 43.0,
@@ -959,10 +983,10 @@
       "precio_total": 288.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 5,
       "nombre": "MARIO KART 8",
       "precio_unitario": 44.0,
-      "precio_total": 88.0
+      "precio_total": 220.0
     },
     {
       "cantidad": 1,
@@ -977,10 +1001,10 @@
       "precio_total": 44.0
     },
     {
-      "cantidad": 1,
+      "cantidad": 3,
       "nombre": "MARIO ODISSEY",
       "precio_unitario": 44.0,
-      "precio_total": 44.0
+      "precio_total": 132.0
     },
     {
       "cantidad": 0,
@@ -1187,10 +1211,10 @@
       "precio_total": 43.0
     },
     {
-      "cantidad": 1,
+      "cantidad": 0,
       "nombre": "PIKMIN4",
       "precio_unitario": 43.0,
-      "precio_total": 43.0
+      "precio_total": 0.0
     },
     {
       "cantidad": 0,
@@ -1427,10 +1451,10 @@
       "precio_total": 90.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 1,
       "nombre": "TOMODACHI LIFE",
       "precio_unitario": 46.0,
-      "precio_total": 92.0
+      "precio_total": 46.0
     },
     {
       "cantidad": 3,
@@ -1469,16 +1493,16 @@
       "precio_total": 40.0
     },
     {
-      "cantidad": 3,
+      "cantidad": 2,
       "nombre": "YOSHIS CRAFTED WORLD",
       "precio_unitario": 44.0,
-      "precio_total": 132.0
+      "precio_total": 88.0
     },
     {
-      "cantidad": 4,
+      "cantidad": 3,
       "nombre": "ZELDA BREATH OF THE WILD",
       "precio_unitario": 44.0,
-      "precio_total": 176.0
+      "precio_total": 132.0
     },
     {
       "cantidad": 4,
@@ -1807,22 +1831,22 @@
       "precio_total": 84.0
     },
     {
-      "cantidad": 5,
+      "cantidad": 9,
       "nombre": "CRASH TEAM RASING CTR",
       "precio_unitario": 28.0,
-      "precio_total": 140.0
+      "precio_total": 252.0
     },
     {
-      "cantidad": 5,
+      "cantidad": 2,
       "nombre": "CUPHEAD",
       "precio_unitario": 24.0,
-      "precio_total": 120.0
+      "precio_total": 48.0
     },
     {
-      "cantidad": 4,
+      "cantidad": 2,
       "nombre": "DARK SOULS TRIOLOGIA",
       "precio_unitario": 35.0,
-      "precio_total": 140.0
+      "precio_total": 70.0
     },
     {
       "cantidad": 1,
@@ -1843,10 +1867,10 @@
       "precio_total": 28.0
     },
     {
-      "cantidad": 40,
+      "cantidad": 39,
       "nombre": "DEAD OR ALIVE 6",
       "precio_unitario": 20.0,
-      "precio_total": 800.0
+      "precio_total": 780.0
     },
     {
       "cantidad": 1,
@@ -1981,10 +2005,10 @@
       "precio_total": 123.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 4,
       "nombre": "ELDEN RING NORMAL AMER.",
       "precio_unitario": 27.0,
-      "precio_total": 54.0
+      "precio_total": 108.0
     },
     {
       "cantidad": 0,
@@ -2041,10 +2065,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 12,
+      "cantidad": 13,
       "nombre": "FC 27",
-      "precio_unitario": 50.0,
-      "precio_total": 600.0
+      "precio_unitario": 52.0,
+      "precio_total": 676.0
     },
     {
       "cantidad": 2,
@@ -2053,10 +2077,10 @@
       "precio_total": 70.0
     },
     {
-      "cantidad": 0,
-      "nombre": "FINAL FANTASY XV",
-      "precio_unitario": 35.0,
-      "precio_total": 0.0
+      "cantidad": 1,
+      "nombre": "FINAL FANTASY XV ROYAL EDITION",
+      "precio_unitario": 21.0,
+      "precio_total": 21.0
     },
     {
       "cantidad": 1,
@@ -2143,10 +2167,10 @@
       "precio_total": 62.0
     },
     {
-      "cantidad": 8,
+      "cantidad": 7,
       "nombre": "GOD OF WAR 3",
       "precio_unitario": 19.0,
-      "precio_total": 152.0
+      "precio_total": 133.0
     },
     {
       "cantidad": 3,
@@ -2155,10 +2179,10 @@
       "precio_total": 57.0
     },
     {
-      "cantidad": 6,
+      "cantidad": 9,
       "nombre": "GOD OF WAR RAGNAROK AMER.",
       "precio_unitario": 27.0,
-      "precio_total": 162.0
+      "precio_total": 243.0
     },
     {
       "cantidad": 3,
@@ -2167,10 +2191,10 @@
       "precio_total": 84.0
     },
     {
-      "cantidad": 6,
+      "cantidad": 35,
       "nombre": "GTA V PREMIUM EDITION",
       "precio_unitario": 20.0,
-      "precio_total": 120.0
+      "precio_total": 700.0
     },
     {
       "cantidad": 4,
@@ -2299,10 +2323,10 @@
       "precio_total": 190.0
     },
     {
-      "cantidad": 0,
-      "nombre": "LEGO BATMAN BEYON 3",
-      "precio_unitario": 17.0,
-      "precio_total": 0.0
+      "cantidad": 1,
+      "nombre": "LEGO BATMAN 3",
+      "precio_unitario": 20.0,
+      "precio_total": 20.0
     },
     {
       "cantidad": 1,
@@ -2479,10 +2503,10 @@
       "precio_total": 52.0
     },
     {
-      "cantidad": 7,
+      "cantidad": 9,
       "nombre": "MORTAL KOMBAT 11 ULTIMATE",
-      "precio_unitario": 17.0,
-      "precio_total": 119.0
+      "precio_unitario": 20.0,
+      "precio_total": 180.0
     },
     {
       "cantidad": 0,
@@ -2509,10 +2533,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "MX VS ATV ALL OUT 2020 PRO NATIONALS EDITION",
       "precio_unitario": 17.0,
-      "precio_total": 0.0
+      "precio_total": 17.0
     },
     {
       "cantidad": 1,
@@ -2581,10 +2605,10 @@
       "precio_total": 50.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 3,
       "nombre": "NIER AUTOMATA GOTY",
       "precio_unitario": 21.0,
-      "precio_total": 0.0
+      "precio_total": 63.0
     },
     {
       "cantidad": 3,
@@ -2707,16 +2731,16 @@
       "precio_total": 115.0
     },
     {
-      "cantidad": 7,
+      "cantidad": 6,
       "nombre": "RED DEAD REDEMPTION 2",
       "precio_unitario": 20.0,
-      "precio_total": 140.0
+      "precio_total": 120.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 4,
       "nombre": "RESIDENT EVIL ORIGINS COLLECTION",
       "precio_unitario": 17.0,
-      "precio_total": 34.0
+      "precio_total": 68.0
     },
     {
       "cantidad": 1,
@@ -2737,10 +2761,10 @@
       "precio_total": 54.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 5,
       "nombre": "RESIDENT EVIL 4 REMAKE",
       "precio_unitario": 22.0,
-      "precio_total": 44.0
+      "precio_total": 110.0
     },
     {
       "cantidad": 7,
@@ -2749,10 +2773,10 @@
       "precio_total": 119.0
     },
     {
-      "cantidad": 5,
+      "cantidad": 4,
       "nombre": "RESIDENT EVIL 6",
       "precio_unitario": 17.0,
-      "precio_total": 85.0
+      "precio_total": 68.0
     },
     {
       "cantidad": 3,
@@ -2827,10 +2851,10 @@
       "precio_total": 58.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "SONIC MANIA",
       "precio_unitario": 22.0,
-      "precio_total": 0.0
+      "precio_total": 22.0
     },
     {
       "cantidad": 1,
@@ -2845,16 +2869,16 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 1,
+      "cantidad": 3,
       "nombre": "SPIDER MAN MILES MORALES",
       "precio_unitario": 28.0,
-      "precio_total": 28.0
+      "precio_total": 84.0
     },
     {
-      "cantidad": 1,
+      "cantidad": 3,
       "nombre": "SPIDERMAN ED. JUEGO DEL AÑO",
       "precio_unitario": 36.0,
-      "precio_total": 36.0
+      "precio_total": 108.0
     },
     {
       "cantidad": 0,
@@ -2935,10 +2959,10 @@
       "precio_total": 50.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 12,
       "nombre": "TEKKEN 7",
       "precio_unitario": 17.0,
-      "precio_total": 34.0
+      "precio_total": 204.0
     },
     {
       "cantidad": 1,
@@ -3043,10 +3067,10 @@
       "precio_total": 30.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "TOMB RAIDER RISE OF THE 20 YEAR CELEBRATION",
       "precio_unitario": 20.0,
-      "precio_total": 0.0
+      "precio_total": 20.0
     },
     {
       "cantidad": 5,
@@ -3074,15 +3098,15 @@
     },
     {
       "cantidad": 5,
-      "nombre": "UNTIL DANW RUSH OF BLOOD",
+      "nombre": "UNTIL DAWN RUSH OF BLOOD",
       "precio_unitario": 12.0,
       "precio_total": 60.0
     },
     {
-      "cantidad": 0,
-      "nombre": "UTIL DANW",
-      "precio_unitario": 14.0,
-      "precio_total": 0.0
+      "cantidad": 1,
+      "nombre": "UNTIL DAWN",
+      "precio_unitario": 18.0,
+      "precio_total": 18.0
     },
     {
       "cantidad": 2,
@@ -3147,10 +3171,16 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 3,
+      "nombre": "ATTACK ON TITAN 3",
+      "precio_unitario": 59.0,
+      "precio_total": 177.0
+    },
+    {
+      "cantidad": 1,
       "nombre": "ALAN WAKE 2 DELUX EDICION",
       "precio_unitario": 37.0,
-      "precio_total": 0.0
+      "precio_total": 37.0
     },
     {
       "cantidad": 2,
@@ -3183,10 +3213,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 4,
+      "cantidad": 3,
       "nombre": "ASTRO BOT",
       "precio_unitario": 43.0,
-      "precio_total": 172.0
+      "precio_total": 129.0
     },
     {
       "cantidad": 1,
@@ -3279,16 +3309,16 @@
       "precio_total": 189.0
     },
     {
-      "cantidad": 1,
+      "cantidad": 2,
       "nombre": "CRONOS THE NEW DAWN",
       "precio_unitario": 27.0,
-      "precio_total": 27.0
+      "precio_total": 54.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "CYBERPUNK ULTIMATE EDICION",
       "precio_unitario": 39.0,
-      "precio_total": 0.0
+      "precio_total": 39.0
     },
     {
       "cantidad": 3,
@@ -3322,7 +3352,7 @@
     },
     {
       "cantidad": 2,
-      "nombre": "DEATH STRANDING DIRECTOR CUT",
+      "nombre": "DEATH STRANDING DIRECTOR'S CUT",
       "precio_unitario": 29.0,
       "precio_total": 58.0
     },
@@ -3369,10 +3399,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "DRAGON BALL XENOVERSE 2",
       "precio_unitario": 22.0,
-      "precio_total": 0.0
+      "precio_total": 22.0
     },
     {
       "cantidad": 1,
@@ -3412,15 +3442,21 @@
     },
     {
       "cantidad": 0,
-      "nombre": "ELDEN RING AMER",
-      "precio_unitario": 43.0,
+      "nombre": "DEFIANCE DELUXE EDITION",
+      "precio_unitario": 54.0,
       "precio_total": 0.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 3,
+      "nombre": "ELDEN RING AMER",
+      "precio_unitario": 43.0,
+      "precio_total": 129.0
+    },
+    {
+      "cantidad": 1,
       "nombre": "ELDEN RING EU",
       "precio_unitario": 36.0,
-      "precio_total": 0.0
+      "precio_total": 36.0
     },
     {
       "cantidad": 2,
@@ -3447,10 +3483,10 @@
       "precio_total": 84.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "FARCRY 6",
-      "precio_unitario": 35.0,
-      "precio_total": 0.0
+      "precio_unitario": 20.0,
+      "precio_total": 20.0
     },
     {
       "cantidad": 2,
@@ -3465,16 +3501,16 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "FC 26",
-      "precio_unitario": 40.0,
-      "precio_total": 0.0
+      "precio_unitario": 38.0,
+      "precio_total": 38.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 46,
       "nombre": "FC 27",
-      "precio_unitario": 44.0,
-      "precio_total": 0.0
+      "precio_unitario": 50.0,
+      "precio_total": 2300.0
     },
     {
       "cantidad": 2,
@@ -3483,10 +3519,10 @@
       "precio_total": 58.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "FINAL FANTASY XVI",
-      "precio_unitario": 25.0,
-      "precio_total": 0.0
+      "precio_unitario": 26.0,
+      "precio_total": 26.0
     },
     {
       "cantidad": 2,
@@ -3519,10 +3555,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "FORMULA 2024",
-      "precio_unitario": 42.0,
-      "precio_total": 0.0
+      "precio_unitario": 31.0,
+      "precio_total": 31.0
     },
     {
       "cantidad": 1,
@@ -3561,10 +3597,10 @@
       "precio_total": 72.0
     },
     {
-      "cantidad": 4,
+      "cantidad": 9,
       "nombre": "GOD OF WAR RAGNAROK",
       "precio_unitario": 33.0,
-      "precio_total": 132.0
+      "precio_total": 297.0
     },
     {
       "cantidad": 1,
@@ -3585,16 +3621,16 @@
       "precio_total": 108.0
     },
     {
-      "cantidad": 7,
+      "cantidad": 12,
       "nombre": "GTA V",
       "precio_unitario": 22.0,
-      "precio_total": 154.0
+      "precio_total": 264.0
     },
     {
-      "cantidad": 69,
+      "cantidad": 82,
       "nombre": "GTA VI",
       "precio_unitario": 80.0,
-      "precio_total": 5520.0
+      "precio_total": 6560.0
     },
     {
       "cantidad": 0,
@@ -3729,10 +3765,10 @@
       "precio_total": 23.0
     },
     {
-      "cantidad": 1,
+      "cantidad": 2,
       "nombre": "LEGO STAR WAR SKYWALKER",
       "precio_unitario": 21.0,
-      "precio_total": 21.0
+      "precio_total": 42.0
     },
     {
       "cantidad": 0,
@@ -3819,10 +3855,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 11,
       "nombre": "MINECRAFT",
       "precio_unitario": 31.0,
-      "precio_total": 62.0
+      "precio_total": 341.0
     },
     {
       "cantidad": 1,
@@ -3861,10 +3897,10 @@
       "precio_total": 50.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 1,
       "nombre": "NARUTO X BORUTO CONNECTIONS",
       "precio_unitario": 21.0,
-      "precio_total": 42.0
+      "precio_total": 21.0
     },
     {
       "cantidad": 1,
@@ -3957,28 +3993,28 @@
       "precio_total": 29.0
     },
     {
-      "cantidad": 3,
+      "cantidad": 1,
       "nombre": "POPPY PLAYTIME",
       "precio_unitario": 31.0,
-      "precio_total": 93.0
-    },
-    {
-      "cantidad": 2,
-      "nombre": "PRAGMATA",
-      "precio_unitario": 51.0,
-      "precio_total": 102.0
-    },
-    {
-      "cantidad": 0,
-      "nombre": "PRINCIPE DE PERSA",
-      "precio_unitario": 47.0,
-      "precio_total": 0.0
+      "precio_total": 31.0
     },
     {
       "cantidad": 1,
+      "nombre": "PRAGMATA",
+      "precio_unitario": 51.0,
+      "precio_total": 51.0
+    },
+    {
+      "cantidad": 1,
+      "nombre": "PRINCIPE DE PERSIA THE LOST CROWN",
+      "precio_unitario": 22.0,
+      "precio_total": 22.0
+    },
+    {
+      "cantidad": 3,
       "nombre": "RED DEAD REDEMPTION 1",
-      "precio_unitario": 32.0,
-      "precio_total": 32.0
+      "precio_unitario": 29.0,
+      "precio_total": 87.0
     },
     {
       "cantidad": 3,
@@ -3987,10 +4023,10 @@
       "precio_total": 93.0
     },
     {
-      "cantidad": 1,
+      "cantidad": 6,
       "nombre": "RAYMAN LEGENDS RETOLD",
-      "precio_unitario": 43.0,
-      "precio_total": 43.0
+      "precio_unitario": 42.0,
+      "precio_total": 252.0
     },
     {
       "cantidad": 2,
@@ -4017,10 +4053,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 2,
       "nombre": "RESIDENT EVIL 4 RAMAKE",
-      "precio_unitario": 23.0,
-      "precio_total": 0.0
+      "precio_unitario": 20.0,
+      "precio_total": 40.0
     },
     {
       "cantidad": 2,
@@ -4143,10 +4179,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 1,
       "nombre": "SPIDER MAN 2",
       "precio_unitario": 39.0,
-      "precio_total": 78.0
+      "precio_total": 39.0
     },
     {
       "cantidad": 2,
@@ -4197,6 +4233,12 @@
       "precio_total": 34.0
     },
     {
+      "cantidad": 1,
+      "nombre": "STAR WARS OUTLAWS NORMAL",
+      "precio_unitario": 22.0,
+      "precio_total": 22.0
+    },
+    {
       "cantidad": 0,
       "nombre": "STAR WARS OUTLAWS",
       "precio_unitario": 42.0,
@@ -4221,22 +4263,22 @@
       "precio_total": 48.0
     },
     {
-      "cantidad": 1,
+      "cantidad": 7,
       "nombre": "STREET FIGHTER 6",
-      "precio_unitario": 28.0,
-      "precio_total": 28.0
+      "precio_unitario": 25.0,
+      "precio_total": 175.0
     },
     {
-      "cantidad": 2,
+      "cantidad": 15,
       "nombre": "TEKKEN 8",
-      "precio_unitario": 24.0,
-      "precio_total": 48.0
+      "precio_unitario": 23.0,
+      "precio_total": 345.0
     },
     {
-      "cantidad": 0,
+      "cantidad": 1,
       "nombre": "TOY STORY COMPLETE DOUBLE PACK",
       "precio_unitario": 34.0,
-      "precio_total": 0.0
+      "precio_total": 34.0
     },
     {
       "cantidad": 1,
@@ -4257,10 +4299,10 @@
       "precio_total": 0.0
     },
     {
-      "cantidad": 1,
+      "cantidad": 2,
       "nombre": "THE HOUSE OF THE DEAD 2 REMAKE INFECT",
-      "precio_unitario": 32.0,
-      "precio_total": 32.0
+      "precio_unitario": 31.0,
+      "precio_total": 62.0
     },
     {
       "cantidad": 1,
@@ -4275,10 +4317,10 @@
       "precio_total": 132.0
     },
     {
-      "cantidad": 4,
+      "cantidad": 7,
       "nombre": "THE LAST OF US PARTE 2 AMERICANO",
       "precio_unitario": 35.0,
-      "precio_total": 140.0
+      "precio_total": 245.0
     },
     {
       "cantidad": 2,
@@ -4384,126 +4426,5 @@
     }
   ],
   "ACCESORIOS": [],
-  "CONSOLAS": [
-    {
-      "cantidad": 1,
-      "nombre": "PLAY 5 PRO",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "PLAY 5 SLIM C/LECTOR S/JUEGO",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "PLAY 5 SLIM C/LECTOR + ASTROBOT Y GRAN TURISMO 7",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "PLAY 5 SLIM DIGITAL S/J",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "PLAY 5 SLIM DIGITAL + NBA 2K 26",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "PLAY 5 SLIM DIGITAL + GRAN TURISMO Y ASTROBOT",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "PLAYSTATION PORTAL",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "PLAY 4 SLIM + GOD OF WAR RAGNAROK",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "AMU PLAY 4 PRO C/B -1TB-TC",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "AMU PLAY 4 SLIM 1TB -TC",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 4,
-      "nombre": "AMU PLAY 4 FAT 1B EDIC CALL OF DUTY BLACK OPS 3 - TC",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "PLAY 3 SUPER SLIM",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "XBOX ONE 1TB + RARE REPLAY, ORI Y GEARS OF WAR ULT EDITION -TC",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "XBOX 360 C/B",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "NINTENDO SWITCH 2 S/J",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "NINTENDO SWITCH 2 + MARIO KART WORLD",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "NINTENDO SWITCH 2 + POKEMON Z-A",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "NINTENDO SWITCH OLED C/NEON",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "NINTENDO 2019",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    },
-    {
-      "cantidad": 1,
-      "nombre": "AMU NINTENDO SWITCH LITE C/A + CHIPEO C/J",
-      "precio_unitario": null,
-      "precio_total": 0.0
-    }
-  ]
+  "CONSOLAS": []
 }
